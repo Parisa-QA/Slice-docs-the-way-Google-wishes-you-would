@@ -1,0 +1,3 @@
+content_type,recommended_config,clean_boundaries_pct,reason
+Podcast transcript,Recursive-2000tok-ov50-sentence_first,33.3,Best measured clean-boundary result for the podcast. Prefer configurations that keep conversational sentences together.
+PDF document,Recursive-2000tok-ov50-structure_first,24.1,Best measured clean-boundary result for the PDF. Prefer configurations that preserve paragraph/sentence structure.
